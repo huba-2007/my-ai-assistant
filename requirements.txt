@@ -1,1 +1,7 @@
 streamlit
+# 文生图模型所需的核心依赖库
+diffusers==0.21.4
+transformers==4.35.2
+accelerate==0.26.0
+scipy==1.11.4
+ftfy==6.2.0
